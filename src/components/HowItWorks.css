@@ -1,0 +1,93 @@
+.how-it-works {
+  background-color: var(--bg-gray);
+  color: var(--text-light);
+  text-align: center;
+}
+
+.hiw-header {
+  margin-bottom: 60px;
+}
+
+.hiw-header h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hiw-header .highlight {
+  color: var(--primary-color);
+}
+
+.hiw-header p {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+.hiw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.hiw-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 40px 30px;
+  border-radius: 12px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.hiw-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--primary-color);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.hiw-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.hiw-card:hover::before {
+  transform: scaleX(1);
+}
+
+.icon-container {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 25px;
+  display: inline-block;
+  padding: 20px;
+  background: rgba(255, 3, 54, 0.1);
+  border-radius: 50%;
+}
+
+.hiw-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.hiw-card p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.hiw-cta {
+  margin-top: 40px;
+}
+
+@media screen and (max-width: 768px) {
+  .hiw-header h2 {
+    font-size: 2.2rem;
+  }
+}
